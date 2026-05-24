@@ -1,0 +1,16 @@
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\bin\Debug\net6.0-windows\Soccer App.exe
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\bin\Debug\net6.0-windows\Soccer App.deps.json
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\bin\Debug\net6.0-windows\Soccer App.runtimeconfig.json
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\bin\Debug\net6.0-windows\Soccer App.dll
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\bin\Debug\net6.0-windows\Soccer App.pdb
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer_App.Form1.resources
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.AssemblyInfoInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.AssemblyInfo.cs
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.dll
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\refint\Soccer App.dll
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.pdb
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\Soccer App.genruntimeconfig.cache
+C:\Users\Ilham Fadhilah\source\repos\Soccer App\Soccer App\obj\Debug\net6.0-windows\ref\Soccer App.dll

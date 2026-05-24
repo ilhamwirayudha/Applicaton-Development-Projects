@@ -1,0 +1,11 @@
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\bin\Debug\TakeHomeW08.exe.config
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\bin\Debug\TakeHomeW08.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\bin\Debug\TakeHomeW08.pdb
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.csproj.AssemblyReference.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.Form1.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.Form2.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.Properties.Resources.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeW08\TakeHomeW08\obj\Debug\TakeHomeW08.pdb

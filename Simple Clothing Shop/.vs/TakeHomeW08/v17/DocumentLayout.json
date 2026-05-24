@@ -1,0 +1,106 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|c:\\users\\ilham fadhilah\\desktop\\projects\\appdev\\take-home-w08-main\\takehomew08\\takehomew08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|solutionrelative:takehomew08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\takehomew08\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|solutionrelative:takehomew08\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\takehomew08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|solutionrelative:takehomew08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\takehomew08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|solutionrelative:takehomew08\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\takehomew08\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EE8B1F3C-3077-4A89-B1E9-FCD471AA0D97}|TakeHomeW08\\TakeHomeW08.csproj|solutionrelative:takehomew08\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Program.cs",
+              "RelativeDocumentMoniker": "TakeHomeW08\\Program.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Program.cs",
+              "RelativeToolTip": "TakeHomeW08\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAkAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:16:38.66Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form1.cs",
+              "RelativeDocumentMoniker": "TakeHomeW08\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form1.cs",
+              "RelativeToolTip": "TakeHomeW08\\Form1.cs",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAswP0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:16:38.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form2.cs",
+              "RelativeDocumentMoniker": "TakeHomeW08\\Form2.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form2.cs",
+              "RelativeToolTip": "TakeHomeW08\\Form2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:16:38.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form1.cs",
+              "RelativeDocumentMoniker": "TakeHomeW08\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form1.cs [Design]",
+              "RelativeToolTip": "TakeHomeW08\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:16:39.259Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form2.cs",
+              "RelativeDocumentMoniker": "TakeHomeW08\\Form2.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Take-Home-W08-main\\TakeHomeW08\\TakeHomeW08\\Form2.cs [Design]",
+              "RelativeToolTip": "TakeHomeW08\\Form2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:16:39.278Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

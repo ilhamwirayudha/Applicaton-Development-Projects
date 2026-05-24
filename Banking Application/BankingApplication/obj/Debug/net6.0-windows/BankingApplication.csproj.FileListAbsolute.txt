@@ -1,0 +1,22 @@
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.Form1.resources
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.AssemblyInfoInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.AssemblyInfo.cs
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\bin\Debug\net6.0-windows\BankingApplication.exe
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\bin\Debug\net6.0-windows\BankingApplication.deps.json
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\bin\Debug\net6.0-windows\BankingApplication.runtimeconfig.json
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\bin\Debug\net6.0-windows\BankingApplication.dll
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\bin\Debug\net6.0-windows\BankingApplication.pdb
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.Form1.resources
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.AssemblyInfoInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.AssemblyInfo.cs
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.dll
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\refint\BankingApplication.dll
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.pdb
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\BankingApplication.genruntimeconfig.cache
+C:\Users\Ilham Fadhilah\source\repos\BankingApplication - Copy\BankingApplication\obj\Debug\net6.0-windows\ref\BankingApplication.dll

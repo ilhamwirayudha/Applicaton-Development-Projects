@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB2E56B5-F7F2-42E9-8A43-18EE7E4BC562}|Take Home W05\\Take Home W05.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\take home w05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BB2E56B5-F7F2-42E9-8A43-18EE7E4BC562}|Take Home W05\\Take Home W05.csproj|solutionrelative:take home w05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB2E56B5-F7F2-42E9-8A43-18EE7E4BC562}|Take Home W05\\Take Home W05.csproj|c:\\users\\ilham fadhilah\\desktop\\projects\\appdev\\inventory blink shop\\take home w05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB2E56B5-F7F2-42E9-8A43-18EE7E4BC562}|Take Home W05\\Take Home W05.csproj|solutionrelative:take home w05\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\Take Home W05\\Form1.cs",
+              "RelativeDocumentMoniker": "Take Home W05\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\Take Home W05\\Form1.cs",
+              "RelativeToolTip": "Take Home W05\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:17:22.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\Take Home W05\\Form1.cs",
+              "RelativeDocumentMoniker": "Take Home W05\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Inventory Blink Shop\\Take Home W05\\Form1.cs [Design]",
+              "RelativeToolTip": "Take Home W05\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:17:23.427Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

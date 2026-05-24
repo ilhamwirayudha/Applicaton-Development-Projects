@@ -1,0 +1,33 @@
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe.config
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.pdb
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.AssemblyReference.cache
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.Form1.resources
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.Properties.Resources.resources
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.GenerateResource.cache
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.exe
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.pdb
+C:\Users\Asus\source\repos\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.Form2.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe.config
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\bin\Debug\WindowsFormsApp5.pdb
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.AssemblyReference.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.Form1.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.Form2.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.Properties.Resources.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\WindowsFormsApp5\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.pdb
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\bin\Debug\TakeHomeWeek09.exe.config
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\bin\Debug\TakeHomeWeek09.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\bin\Debug\TakeHomeWeek09.pdb
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.AssemblyReference.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.Form1.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.Form2.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.Properties.Resources.resources
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.GenerateResource.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\WindowsFormsApp5.csproj.CoreCompileInputs.cache
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.exe
+C:\Users\Ilham Fadhilah\OneDrive\Documents\UC\Mata Kuliah\Semester 2\Application Development\Week 9\Take Home\TakeHomeWeek09\WindowsFormsApp5\obj\Debug\TakeHomeWeek09.pdb

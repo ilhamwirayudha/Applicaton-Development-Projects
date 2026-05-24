@@ -1,0 +1,56 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ilham Fadhilah\\OneDrive\\Documents\\UC\\Mata Kuliah\\Semester 2\\Application Development\\Week 14\\TakeHomeW14\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0687BA2-2887-438A-B443-9A3B07D81A15}|TakeHomeW14\\TakeHomeW14.csproj|c:\\users\\ilham fadhilah\\onedrive\\documents\\uc\\mata kuliah\\semester 2\\application development\\week 14\\takehomew14\\takehomew14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0687BA2-2887-438A-B443-9A3B07D81A15}|TakeHomeW14\\TakeHomeW14.csproj|solutionrelative:takehomew14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0687BA2-2887-438A-B443-9A3B07D81A15}|TakeHomeW14\\TakeHomeW14.csproj|C:\\Users\\Ilham Fadhilah\\OneDrive\\Documents\\UC\\Mata Kuliah\\Semester 2\\Application Development\\Week 14\\TakeHomeW14\\takehomew14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A0687BA2-2887-438A-B443-9A3B07D81A15}|TakeHomeW14\\TakeHomeW14.csproj|solutionrelative:takehomew14\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\OneDrive\\Documents\\UC\\Mata Kuliah\\Semester 2\\Application Development\\Week 14\\TakeHomeW14\\TakeHomeW14\\Form1.cs",
+              "RelativeDocumentMoniker": "TakeHomeW14\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\OneDrive\\Documents\\UC\\Mata Kuliah\\Semester 2\\Application Development\\Week 14\\TakeHomeW14\\TakeHomeW14\\Form1.cs",
+              "RelativeToolTip": "TakeHomeW14\\Form1.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAB4AAAAUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T04:18:58.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\OneDrive\\Documents\\UC\\Mata Kuliah\\Semester 2\\Application Development\\Week 14\\TakeHomeW14\\TakeHomeW14\\Form1.cs",
+              "RelativeDocumentMoniker": "TakeHomeW14\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\source\\repos\\TakeHomeW14\\TakeHomeW14\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\..\\..\\source\\repos\\TakeHomeW14\\TakeHomeW14\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-05T04:18:40.107Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

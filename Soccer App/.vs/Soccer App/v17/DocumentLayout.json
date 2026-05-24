@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BBFC20FF-0273-430C-A3D1-ABC44B6A575A}|Soccer App\\Soccer App.csproj|C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\soccer app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BBFC20FF-0273-430C-A3D1-ABC44B6A575A}|Soccer App\\Soccer App.csproj|solutionrelative:soccer app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBFC20FF-0273-430C-A3D1-ABC44B6A575A}|Soccer App\\Soccer App.csproj|c:\\users\\ilham fadhilah\\desktop\\projects\\appdev\\soccer app\\soccer app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBFC20FF-0273-430C-A3D1-ABC44B6A575A}|Soccer App\\Soccer App.csproj|solutionrelative:soccer app\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\Soccer App\\Form1.cs",
+              "RelativeDocumentMoniker": "Soccer App\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\Soccer App\\Form1.cs",
+              "RelativeToolTip": "Soccer App\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:23:45.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\Soccer App\\Form1.cs",
+              "RelativeDocumentMoniker": "Soccer App\\Form1.cs",
+              "ToolTip": "C:\\Users\\Ilham Fadhilah\\Desktop\\Projects\\Appdev\\Soccer App\\Soccer App\\Form1.cs [Design]",
+              "RelativeToolTip": "Soccer App\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-23T03:23:46.336Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
